@@ -1,5 +1,6 @@
 from pydantic import BaseModel
-from typing import TypedDict
+from typing import TypedDict, TypeAlias
+
 
 class Node(TypedDict):
     curso: str
@@ -14,7 +15,7 @@ class EdgeData(TypedDict):
     weight: float
 
 
-type Edge = tuple[str, str, EdgeData]
+Edge: TypeAlias = tuple[str, str, EdgeData]
 
 
 class ChatRequest(BaseModel):

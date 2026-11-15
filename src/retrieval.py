@@ -22,7 +22,7 @@ def retrieval(
     top_k = get_tok_k(
         msg_embedding,
         embeddings,
-        5
+        10
     )
 
     print(".:. Construindo subgrafo .:.")
