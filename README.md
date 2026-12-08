@@ -2,6 +2,10 @@
 
 Ferramenta para scraping, análise e visualização de Trabalhos de Conclusão de Curso (TCCs) da Universidade Federal de Lavras (UFLA).
 
+### O README está passando por uma reestruturação e será atualizado em breve.
+
+<!--
+
 ## Funcionalidades
 
 - **Scraping**: Coleta automática de projetos TCC do portal SIP da UFLA
@@ -135,3 +139,4 @@ ufla-tcc-scraper/
 ├── main.py                # Entry point
 └── requirements.txt       # Dependências
 ```
+-->
