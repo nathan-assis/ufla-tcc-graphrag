@@ -1,4 +1,4 @@
-# UFLA TCC Scraper
+# UFLA TCC GraphRAG
 
 Ferramenta para scraping, análise e visualização de Trabalhos de Conclusão de Curso (TCCs) da Universidade Federal de Lavras (UFLA).
 
